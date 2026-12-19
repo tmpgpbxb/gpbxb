@@ -1,0 +1,2643 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fafbff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111318" media="(prefers-color-scheme: dark)">
+<title>狗屁补习班官网 · 专攻初中数学</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet" />
+<script>document.documentElement.classList.add('js');</script>
+<style>
+/* ============================================================
+   Material 3 Design System · 狗屁补习班官网
+   Tokens → Base → Components → Layout → Responsive → Motion
+   ============================================================ */
+
+/* ---------- 1. Tokens: light scheme ---------- */
+:root {
+  --md-sys-color-primary: #005fb8;
+  --md-sys-color-on-primary: #ffffff;
+  --md-sys-color-primary-container: #d8e2ff;
+  --md-sys-color-on-primary-container: #001b3b;
+  --md-sys-color-secondary: #545f71;
+  --md-sys-color-on-secondary: #ffffff;
+  --md-sys-color-secondary-container: #d8e2f7;
+  --md-sys-color-on-secondary-container: #111c2c;
+  --md-sys-color-tertiary: #6b5778;
+  --md-sys-color-tertiary-container: #f3daff;
+  --md-sys-color-on-tertiary-container: #251431;
+  --md-sys-color-error: #ba1a1a;
+  --md-sys-color-on-error: #ffffff;
+  --md-sys-color-error-container: #ffdad6;
+  --md-sys-color-on-error-container: #410002;
+
+  --md-sys-color-surface: #fafbff;
+  --md-sys-color-surface-dim: #d9dae0;
+  --md-sys-color-surface-bright: #fafbff;
+  --md-sys-color-surface-container-lowest: #ffffff;
+  --md-sys-color-surface-container-low: #eef2f9;
+  --md-sys-color-surface-container: #e5eaf4;
+  --md-sys-color-surface-container-high: #dfe4ee;
+  --md-sys-color-surface-container-highest: #d8deea;
+  --md-sys-color-surface-variant: #e0e2eb;
+  --md-sys-color-on-surface: #1a1c20;
+  --md-sys-color-on-surface-variant: #43474e;
+  --md-sys-color-outline: #73777f;
+  --md-sys-color-outline-variant: #c3c7cf;
+  --md-sys-color-inverse-surface: #2f3033;
+  --md-sys-color-inverse-on-surface: #f1f0f4;
+  --md-sys-color-inverse-primary: #adc6ff;
+  --md-sys-color-scrim: 0 0 0;
+  --md-sys-color-success: #2e7d32;
+  --md-sys-color-success-container: #d7f5d9;
+
+  /* state layers */
+  --state-hover: rgba(26, 28, 32, 0.06);
+  --state-press: rgba(26, 28, 32, 0.10);
+  --state-primary-hover: rgba(0, 95, 184, 0.08);
+  --state-primary-press: rgba(0, 95, 184, 0.12);
+  --state-on-primary: rgba(255, 255, 255, 0.10);
+  --state-on-primary-press: rgba(255, 255, 255, 0.18);
+
+  /* hero + top bar */
+  --hero-tint-1: rgba(255, 255, 255, 0.55);
+  --hero-tint-2: rgba(0, 95, 184, 0.08);
+  --hero-shadow: 0 24px 48px -24px rgba(0, 27, 59, 0.50);
+  --hero-tonal-bg: var(--md-sys-color-surface);
+  --hero-tonal-fg: var(--md-sys-color-on-surface);
+  --brand-logo-bg: var(--md-sys-color-primary);
+  --nav-bg: rgba(250, 251, 255, 0.90);
+  --nav-bg-scrolled: rgba(250, 251, 255, 0.97);
+
+  /* component-scoped tokens */
+  --tag-bg: rgba(255, 255, 255, 0.78);
+  --tag-border: rgba(0, 27, 59, 0.12);
+  --chip-bg: rgba(255, 255, 255, 0.78);
+  --ann-grad: linear-gradient(90deg, #d8e2ff, #e9efff);
+  --banner-grad: linear-gradient(135deg, #ba1a1a 0%, #8c1010 100%);
+  --banner-fg: #ffffff;
+  --footer-bg: var(--md-sys-color-surface);
+  --footer-fg: var(--md-sys-color-on-surface);
+  --footer-muted: var(--md-sys-color-on-surface-variant);
+  --footer-line: var(--md-sys-color-outline-variant);
+  --footer-accent: var(--md-sys-color-primary);
+  --avatar-tile: rgba(255, 255, 255, 0.62);
+  --avatar-chip: rgba(255, 255, 255, 0.74);
+  --about-icon-bg: rgba(255, 255, 255, 0.66);
+
+  /* elevation */
+  --md-sys-elevation-1: 0 1px 2px rgba(16, 24, 40, 0.06), 0 1px 3px 1px rgba(16, 24, 40, 0.08);
+  --md-sys-elevation-2: 0 2px 4px rgba(16, 24, 40, 0.06), 0 6px 14px -4px rgba(16, 24, 40, 0.12);
+  --md-sys-elevation-3: 0 8px 20px -6px rgba(16, 24, 40, 0.18), 0 2px 6px rgba(16, 24, 40, 0.08);
+  --md-sys-elevation-4: 0 18px 40px -12px rgba(16, 24, 40, 0.26), 0 4px 12px rgba(16, 24, 40, 0.08);
+
+  /* shape: 20 / 14 / 10 like the math web M3 system */
+  --md-sys-shape-corner-xs: 4px;
+  --md-sys-shape-corner-sm: 10px;
+  --md-sys-shape-corner-md: 14px;
+  --md-sys-shape-corner-lg: 14px;
+  --md-sys-shape-corner-xl: 20px;
+  --md-sys-shape-corner-xxl: 26px;
+  --md-sys-shape-corner-full: 9999px;
+
+  /* motion */
+  --md-sys-motion-standard: cubic-bezier(0.2, 0, 0, 1);
+  --md-sys-motion-emphasized: cubic-bezier(0.2, 0, 0, 1);
+  --md-sys-motion-duration-short: 160ms;
+  --md-sys-motion-duration-medium: 280ms;
+  --md-sys-motion-duration-long: 480ms;
+
+  /* layout */
+  --content-max: 1120px;
+  --gutter: clamp(16px, 4vw, 32px);
+  --section-y: clamp(56px, 8vw, 104px);
+  --app-bar-h: 64px;
+}
+
+/* ---------- 2. Tokens: dark scheme ---------- */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --md-sys-color-primary: #aac7ff;
+    --md-sys-color-on-primary: #002f65;
+    --md-sys-color-primary-container: #00458d;
+    --md-sys-color-on-primary-container: #d8e2ff;
+    --md-sys-color-secondary: #bfc7d9;
+    --md-sys-color-on-secondary: #293141;
+    --md-sys-color-secondary-container: #3e4757;
+    --md-sys-color-on-secondary-container: #d8e2f7;
+    --md-sys-color-tertiary: #d8bce6;
+    --md-sys-color-on-tertiary: #3a2945;
+    --md-sys-color-tertiary-container: #52425f;
+    --md-sys-color-on-tertiary-container: #f3daff;
+    --md-sys-color-error: #ffb4ab;
+    --md-sys-color-on-error: #690005;
+    --md-sys-color-error-container: #5c1a17;
+    --md-sys-color-on-error-container: #ffdad6;
+
+    --md-sys-color-surface: #111318;
+    --md-sys-color-surface-dim: #0c0e13;
+    --md-sys-color-surface-bright: #37393e;
+    --md-sys-color-surface-container-lowest: #0c0e13;
+    --md-sys-color-surface-container-low: #1a1d23;
+    --md-sys-color-surface-container: #23272f;
+    --md-sys-color-surface-container-high: #282d37;
+    --md-sys-color-surface-container-highest: #2f3540;
+    --md-sys-color-surface-variant: #3a3f47;
+    --md-sys-color-on-surface: #e3e2e6;
+    --md-sys-color-on-surface-variant: #c3c7cf;
+    --md-sys-color-outline: #8d9199;
+    --md-sys-color-outline-variant: #3a3f47;
+    --md-sys-color-inverse-surface: #e3e2e6;
+    --md-sys-color-inverse-on-surface: #2f3033;
+    --md-sys-color-inverse-primary: #005fb8;
+    --md-sys-color-success: #8fd694;
+    --md-sys-color-success-container: #1e4d22;
+
+    --state-hover: rgba(255, 255, 255, 0.08);
+    --state-press: rgba(255, 255, 255, 0.12);
+    --state-primary-hover: rgba(170, 199, 255, 0.12);
+    --state-primary-press: rgba(170, 199, 255, 0.18);
+
+    --hero-tint-1: rgba(255, 255, 255, 0.09);
+    --hero-tint-2: rgba(0, 0, 0, 0.18);
+    --hero-shadow: 0 24px 48px -24px rgba(0, 0, 0, 0.70);
+    --hero-tonal-bg: var(--md-sys-color-secondary-container);
+    --hero-tonal-fg: var(--md-sys-color-on-secondary-container);
+    --brand-logo-bg: var(--md-sys-color-primary-container);
+
+    --nav-bg: rgba(17, 19, 24, 0.88);
+    --nav-bg-scrolled: rgba(17, 19, 24, 0.97);
+    --tag-bg: rgba(255, 255, 255, 0.10);
+    --tag-border: rgba(216, 226, 255, 0.24);
+    --chip-bg: rgba(255, 255, 255, 0.08);
+    --ann-grad: linear-gradient(90deg, #0a2b4f, #123f70);
+    --banner-grad: linear-gradient(135deg, #8f1c12 0%, #4d0906 100%);
+    --banner-fg: #ffdad6;
+    --avatar-tile: rgba(255, 255, 255, 0.10);
+    --avatar-chip: rgba(0, 0, 0, 0.22);
+    --about-icon-bg: rgba(255, 255, 255, 0.08);
+
+    --md-sys-elevation-1: 0 1px 2px rgba(0, 0, 0, 0.45), 0 1px 3px 1px rgba(0, 0, 0, 0.30);
+    --md-sys-elevation-2: 0 2px 4px rgba(0, 0, 0, 0.45), 0 6px 14px -4px rgba(0, 0, 0, 0.55);
+    --md-sys-elevation-3: 0 8px 20px -6px rgba(0, 0, 0, 0.60), 0 2px 6px rgba(0, 0, 0, 0.45);
+    --md-sys-elevation-4: 0 18px 40px -12px rgba(0, 0, 0, 0.70), 0 4px 12px rgba(0, 0, 0, 0.45);
+  }
+}
+
+/* ---------- 3. Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; padding: 0; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--app-bar-h) + 16px);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: "Roboto", "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--md-sys-color-on-surface);
+  background: var(--md-sys-color-surface);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  transition: background-color var(--md-sys-motion-duration-medium) linear;
+}
+
+body.no-scroll { overflow: hidden; }
+
+::selection {
+  background: var(--md-sys-color-primary);
+  color: var(--md-sys-color-on-primary);
+}
+
+h1, h2, h3, h4 { font-weight: 500; line-height: 1.25; letter-spacing: -0.005em; }
+p { line-height: 1.75; }
+a { color: inherit; }
+img, svg { display: block; max-width: 100%; }
+button { font: inherit; color: inherit; }
+ul, ol { list-style: none; }
+
+:focus-visible {
+  outline: 3px solid var(--md-sys-color-primary);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+.material-symbols-rounded {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  font-size: 20px;
+  line-height: 1;
+  vertical-align: middle;
+  user-select: none;
+  flex-shrink: 0;
+}
+
+.wrap {
+  width: 100%;
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+/* ---------- 4. Top app bar ---------- */
+nav.top-app-bar {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  background: var(--nav-bg);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
+  backdrop-filter: blur(16px) saturate(160%);
+  border-bottom: 1px solid var(--md-sys-color-outline-variant);
+  transition: background-color var(--md-sys-motion-duration-medium) linear,
+              box-shadow var(--md-sys-motion-duration-medium) linear;
+}
+
+@supports not (backdrop-filter: blur(1px)) {
+  nav.top-app-bar { background: var(--md-sys-color-surface); }
+}
+
+nav.top-app-bar.scrolled {
+  background: var(--nav-bg-scrolled);
+  box-shadow: var(--md-sys-elevation-1);
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  height: 64px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 0 0 auto;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  color: var(--md-sys-color-on-surface);
+  text-decoration: none;
+  border-radius: var(--md-sys-shape-corner-sm);
+}
+
+.brand-logo {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 auto;
+  border-radius: var(--md-sys-shape-corner-sm);
+  background: var(--brand-logo-bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 17 53 26.5 32 36 11 26.5Z' fill='%23fff'/%3E%3Cpath d='M20 31.5v8.5c0 4 5.4 7 12 7s12-3 12-7v-8.5' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E") center / 74% no-repeat;
+}
+
+.brand-name { font-weight: 700; }
+.brand-name span { color: var(--md-sys-color-primary); }
+
+.brand-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 9px;
+  border-radius: var(--md-sys-shape-corner-full);
+  background: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 2px;
+  margin-right: -8px;
+}
+
+.nav-links a {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 14px;
+  border-radius: var(--md-sys-shape-corner-full);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--md-sys-color-on-surface-variant);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color var(--md-sys-motion-duration-short) linear,
+              color var(--md-sys-motion-duration-short) linear;
+}
+
+.nav-links a .material-symbols-rounded {
+  font-size: 18px;
+  opacity: 0.85;
+}
+
+.nav-links a:hover {
+  background: var(--state-hover);
+  color: var(--md-sys-color-on-surface);
+}
+
+.nav-links a.active {
+  background: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+}
+
+.nav-links a.active .material-symbols-rounded {
+  opacity: 1;
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+/* scroll progress indicator */
+.scroll-progress {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 3px;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.scroll-progress > span {
+  display: block;
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(90deg, var(--md-sys-color-primary), var(--md-sys-color-tertiary));
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  transition: transform 80ms linear;
+  border-radius: 0 2px 2px 0;
+}
+
+/* ---------- 5. Banners ---------- */
+.disclaimer-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px var(--gutter);
+  background: var(--md-sys-color-error-container);
+  color: var(--md-sys-color-on-error-container);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.disclaimer-banner .material-symbols-rounded {
+  font-size: 20px;
+  font-variation-settings: 'FILL' 1;
+}
+.disclaimer-banner strong { font-weight: 700; }
+
+.announcement-banner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 15px var(--gutter);
+  background: var(--ann-grad);
+  color: var(--md-sys-color-on-primary-container);
+  text-decoration: none;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.5;
+  text-align: center;
+  overflow: hidden;
+  transition: filter var(--md-sys-motion-duration-short) linear;
+}
+
+.announcement-banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: currentColor;
+  opacity: 0;
+  transition: opacity var(--md-sys-motion-duration-short) linear;
+  pointer-events: none;
+}
+.announcement-banner:hover::after { opacity: 0.05; }
+.announcement-banner:active::after { opacity: 0.09; }
+
+.announcement-banner .material-symbols-rounded { font-size: 20px; }
+.announcement-banner .ann-main { display: inline-flex; align-items: center; gap: 10px; min-width: 0; }
+.announcement-banner .ann-text { min-width: 0; text-align: left; }
+.announcement-banner .ann-icon {
+  width: 28px;
+  height: 28px;
+  padding: 3px;
+  border-radius: 50%;
+  background: #ffffff;
+  object-fit: contain;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.18);
+}
+
+.announcement-banner .ann-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 9px;
+  border-radius: var(--md-sys-shape-corner-full);
+  background: var(--md-sys-color-error);
+  color: var(--md-sys-color-on-error);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  box-shadow: 0 0 0 0 rgba(186, 26, 26, 0.45);
+  animation: badge-pulse 2.4s ease-out infinite;
+}
+
+@keyframes badge-pulse {
+  0% { box-shadow: 0 0 0 0 rgba(186, 26, 26, 0.45); }
+  70% { box-shadow: 0 0 0 8px rgba(186, 26, 26, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(186, 26, 26, 0); }
+}
+
+/* ---------- 6. Hero ---------- */
+header.hero {
+  position: relative;
+  overflow: hidden;
+  width: min(calc(100% - 2 * var(--gutter)), calc(var(--content-max) + 64px));
+  margin: 18px auto 0;
+  padding: clamp(40px, 5.4vw, 64px) 0;
+  background:
+    radial-gradient(80% 120% at 100% 0%, var(--hero-tint-1) 0%, transparent 58%),
+    radial-gradient(60% 90% at 0% 100%, var(--hero-tint-2) 0%, transparent 62%),
+    var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+  border-radius: var(--md-sys-shape-corner-xxl);
+}
+
+.hero-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  gap: clamp(32px, 5vw, 64px);
+  align-items: center;
+}
+
+.hero .tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 16px 7px 12px;
+  border-radius: var(--md-sys-shape-corner-full);
+  background: var(--tag-bg);
+  color: var(--md-sys-color-on-primary-container);
+  border: 1px solid var(--tag-border);
+  box-shadow: 0 1px 2px rgba(0, 27, 59, 0.08);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  margin-bottom: 22px;
+}
+
+.hero .tag .material-symbols-rounded {
+  font-size: 17px;
+  color: var(--md-sys-color-primary);
+  font-variation-settings: 'FILL' 1;
+}
+
+.hero h1 {
+  font-size: clamp(2.25rem, 1.35rem + 3.6vw, 3.5rem);
+  line-height: 1.14;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-wrap: balance;
+  word-break: keep-all;
+}
+
+.hero h1 .accent {
+  display: inline-block;
+  color: var(--md-sys-color-primary);
+  position: relative;
+  white-space: nowrap;
+}
+
+.hero p {
+  font-size: clamp(1rem, 0.95rem + 0.3vw, 1.125rem);
+  max-width: 34em;
+  color: var(--md-sys-color-on-primary-container);
+  line-height: 1.8;
+  text-wrap: pretty;
+}
+
+.hero .md-chip.outline {
+  background: var(--chip-bg);
+  border-color: var(--tag-border);
+  color: var(--md-sys-color-on-primary-container);
+}
+
+/* the default tonal fill is too close to the blue hero in light mode */
+.hero .btn-tonal {
+  background: var(--hero-tonal-bg);
+  color: var(--hero-tonal-fg);
+}
+.hero .btn-tonal .material-symbols-rounded { color: var(--md-sys-color-primary); }
+
+.cta-group {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+/* hero storefront photo */
+.hero-visual {
+  position: relative;
+  margin: 0;
+  aspect-ratio: 16 / 11;
+  border-radius: var(--md-sys-shape-corner-xl);
+  overflow: hidden;
+  background: var(--md-sys-color-surface);
+  border: 4px solid rgba(255, 255, 255, 0.78);
+  box-shadow: var(--hero-shadow);
+}
+
+@media (prefers-color-scheme: dark) {
+  .hero-visual { border-color: rgba(216, 226, 255, 0.16); }
+}
+
+.hero-visual img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 45%;
+  transform: scale(1.02);
+  transition: transform 1.4s var(--md-sys-motion-standard);
+}
+
+.hero-visual:hover img { transform: scale(1.06); }
+/* ---------- 7. Sections ---------- */
+main { display: block; }
+
+section {
+  position: relative;
+  padding: var(--section-y) 0;
+}
+
+section.surface {
+  background: var(--md-sys-color-surface-container-low);
+  border-radius: var(--md-sys-shape-corner-xxl);
+  max-width: calc(var(--content-max) + 64px);
+  margin: 0 auto;
+  padding-left: clamp(8px, 2vw, 32px);
+  padding-right: clamp(8px, 2vw, 32px);
+}
+
+.sec-title {
+  max-width: 720px;
+  margin: 0 auto clamp(32px, 4vw, 52px);
+  text-align: center;
+}
+
+.sec-title h2 {
+  font-size: clamp(1.5rem, 1.15rem + 1.4vw, 2.125rem);
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  line-height: 1.3;
+  color: var(--md-sys-color-on-surface);
+  text-wrap: balance;
+}
+
+.sec-title .sub {
+  margin-top: 12px;
+  color: var(--md-sys-color-on-surface-variant);
+  font-size: clamp(0.9375rem, 0.9rem + 0.2vw, 1rem);
+  line-height: 1.7;
+  text-wrap: pretty;
+}
+
+.sec-title h2::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 4px;
+  margin: 18px auto 0;
+  border-radius: var(--md-sys-shape-corner-full);
+  background: linear-gradient(90deg, var(--md-sys-color-primary), var(--md-sys-color-tertiary));
+  opacity: 0.85;
+}
+
+/* ---------- 8. Cards ---------- */
+.md-card {
+  position: relative;
+  background: var(--md-sys-color-surface);
+  border: 1px solid var(--md-sys-color-outline-variant);
+  border-radius: var(--md-sys-shape-corner-xl);
+  transition: box-shadow var(--md-sys-motion-duration-medium) var(--md-sys-motion-standard),
+              transform var(--md-sys-motion-duration-medium) var(--md-sys-motion-standard),
+              border-color var(--md-sys-motion-duration-medium) linear,
+              background-color var(--md-sys-motion-duration-medium) linear;
+}
+
+.md-card:hover {
+  border-color: color-mix(in srgb, var(--md-sys-color-primary) 38%, var(--md-sys-color-outline-variant));
+  box-shadow: var(--md-sys-elevation-2);
+  transform: translateY(-3px);
+}
+
+/* ---------- 9. Buttons ---------- */
+.btn-filled,
+.btn-tonal,
+.btn-outlined,
+.btn-text {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 48px;
+  padding: 0 24px;
+  border-radius: var(--md-sys-shape-corner-full);
+  font-family: inherit;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-decoration: none;
+  cursor: pointer;
+  overflow: hidden;
+  isolation: isolate;
+  -webkit-tap-highlight-color: transparent;
+  transition: box-shadow var(--md-sys-motion-duration-short) linear,
+              background-color var(--md-sys-motion-duration-short) linear,
+              border-color var(--md-sys-motion-duration-short) linear,
+              transform var(--md-sys-motion-duration-short) var(--md-sys-motion-standard);
+}
+
+.btn-filled {
+  background: var(--md-sys-color-primary);
+  color: var(--md-sys-color-on-primary);
+  border: none;
+  box-shadow: var(--md-sys-elevation-1);
+}
+
+.btn-tonal {
+  background: var(--md-sys-color-secondary-container);
+  color: var(--md-sys-color-on-secondary-container);
+  border: none;
+}
+
+.btn-outlined {
+  background: transparent;
+  color: var(--md-sys-color-primary);
+  border: 1px solid var(--md-sys-color-outline);
+}
+
+.btn-text {
+  height: 40px;
+  padding: 0 14px;
+  background: transparent;
+  color: var(--md-sys-color-primary);
+  border: none;
+  font-size: 0.875rem;
+}
+
+/* state layers */
+.btn-filled::after,
+.btn-tonal::after,
+.btn-outlined::after,
+.btn-text::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: currentColor;
+  opacity: 0;
+  transition: opacity var(--md-sys-motion-duration-short) linear;
+  pointer-events: none;
+}
+
+.btn-filled:hover::after { opacity: 0.12; }
+.btn-filled:active::after { opacity: 0.20; }
+.btn-tonal:hover::after,
+.btn-outlined:hover::after,
+.btn-text:hover::after { opacity: 0.08; }
+.btn-tonal:active::after,
+.btn-outlined:active::after,
+.btn-text:active::after { opacity: 0.12; }
+
+.btn-filled:hover { box-shadow: var(--md-sys-elevation-3); }
+.btn-tonal:hover { box-shadow: var(--md-sys-elevation-1); }
+.btn-filled:active,
+.btn-tonal:active { transform: scale(0.98); }
+.btn-outlined:hover { border-color: var(--md-sys-color-primary); }
+
+.btn-filled .material-symbols-rounded,
+.btn-tonal .material-symbols-rounded,
+.btn-outlined .material-symbols-rounded { font-size: 20px; }
+
+/* ripple */
+.ripple-wave {
+  position: absolute;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.22;
+  transform: scale(0);
+  animation: ripple 620ms var(--md-sys-motion-standard) forwards;
+  pointer-events: none;
+  z-index: 0;
+}
+
+@keyframes ripple {
+  to { transform: scale(1); opacity: 0; }
+}
+
+/* ---------- 10. Chips ---------- */
+.chip-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 28px;
+}
+
+.md-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px 7px 11px;
+  border-radius: var(--md-sys-shape-corner-full);
+  background: var(--md-sys-color-secondary-container);
+  color: var(--md-sys-color-on-secondary-container);
+  border: 1px solid transparent;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.md-chip.outline {
+  background: var(--chip-bg);
+  border-color: var(--md-sys-color-outline-variant);
+  color: var(--md-sys-color-on-surface-variant);
+}
+
+.md-chip .material-symbols-rounded { font-size: 17px; opacity: 0.9; }
+.md-chip.outline .material-symbols-rounded { color: var(--md-sys-color-primary); }
+
+/* ---------- 11. Pain section ---------- */
+.pain-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(16px, 2.4vw, 24px);
+}
+
+.pain-card { padding: clamp(24px, 3vw, 32px); }
+
+.pain-card .q {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+  font-weight: 600;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.pain-card .q .material-symbols-rounded {
+  font-size: 24px;
+  padding: 6px;
+  border-radius: var(--md-sys-shape-corner-md);
+  background: var(--md-sys-color-error-container);
+  color: var(--md-sys-color-error);
+  box-sizing: content-box;
+  margin-top: -2px;
+}
+
+.pain-card p {
+  color: var(--md-sys-color-on-surface-variant);
+  font-size: 0.9375rem;
+}
+
+.pain-banner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: clamp(16px, 2.4vw, 24px);
+  padding: clamp(24px, 3vw, 34px);
+  border-radius: var(--md-sys-shape-corner-xl);
+  background:
+    radial-gradient(120% 160% at 100% 0%, rgba(255, 255, 255, 0.18), transparent 55%),
+    var(--banner-grad);
+  color: var(--banner-fg);
+  box-shadow: var(--md-sys-elevation-3);
+  overflow: hidden;
+}
+
+.pain-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: repeating-linear-gradient(135deg,
+    rgba(255, 255, 255, 0.10) 0 2px,
+    transparent 2px 14px);
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.pain-banner .material-symbols-rounded {
+  position: relative;
+  font-size: 40px;
+  opacity: 0.92;
+  font-variation-settings: 'FILL' 1;
+}
+
+.pain-banner p {
+  position: relative;
+  font-size: clamp(1rem, 0.95rem + 0.4vw, 1.1875rem);
+  font-weight: 600;
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+.pain-figure {
+  margin: clamp(28px, 4vw, 44px) auto 0;
+  max-width: 360px;
+  aspect-ratio: 1024 / 820;
+  overflow: hidden;
+}
+
+.pain-figure img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 0%;
+  mix-blend-mode: multiply;
+}
+
+@media (prefers-color-scheme: dark) {
+  .pain-figure img {
+    mix-blend-mode: normal;
+    border-radius: var(--md-sys-shape-corner-xl);
+  }
+}
+
+/* ---------- 12. About ---------- */
+.about-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(28px, 5vw, 56px);
+  align-items: center;
+}
+
+.about-text h3 {
+  font-size: clamp(1.25rem, 1.05rem + 0.7vw, 1.625rem);
+  margin-bottom: 16px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.about-text p {
+  color: var(--md-sys-color-on-surface-variant);
+  font-size: clamp(0.9375rem, 0.9rem + 0.2vw, 1rem);
+  line-height: 1.85;
+}
+
+.about-text p + p { margin-top: 14px; }
+
+.about-media {
+  position: relative;
+  aspect-ratio: 16 / 11;
+  margin: 0;
+}
+
+.about-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: var(--md-sys-shape-corner-xxl);
+  border: 1px solid var(--md-sys-color-outline-variant);
+  box-shadow: var(--md-sys-elevation-2);
+}
+
+.about-emblem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-align: center;
+  color: var(--md-sys-color-on-primary-container);
+  background:
+    radial-gradient(90% 80% at 20% 0%, rgba(255, 255, 255, 0.42), transparent 60%),
+    linear-gradient(150deg, var(--md-sys-color-primary-container), var(--md-sys-color-tertiary-container));
+}
+
+.about-emblem .material-symbols-rounded { font-size: 88px; line-height: 1; opacity: 0.92; }
+.about-emblem b { font-size: clamp(22px, 2.6vw, 34px); font-weight: 800; letter-spacing: 0.02em; }
+.about-emblem small { font-size: 13px; opacity: 0.78; letter-spacing: 0.08em; }
+
+.about-inset {
+  position: absolute;
+  left: -16px;
+  bottom: -16px;
+  width: 24%;
+  max-width: 138px;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: var(--md-sys-shape-corner-lg);
+  border: 5px solid var(--md-sys-color-surface-container-low);
+  box-shadow: var(--md-sys-elevation-3);
+  transform: rotate(-3deg);
+  transition: transform var(--md-sys-motion-duration-medium) var(--md-sys-motion-standard);
+}
+
+.about-media:hover .about-inset { transform: rotate(0deg) scale(1.02); }
+/* ---------- 13. Teacher ---------- */
+.teacher-card {
+  display: grid;
+  grid-template-columns: minmax(0, 300px) minmax(0, 1fr);
+  overflow: hidden;
+  border-radius: var(--md-sys-shape-corner-xxl);
+}
+
+.teacher-card:hover { transform: none; }
+
+.avatar {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 40px 24px;
+  background:
+    radial-gradient(100% 80% at 50% 0%, rgba(255, 255, 255, 0.35), transparent 60%),
+    linear-gradient(165deg, var(--md-sys-color-primary-container), var(--md-sys-color-secondary-container));
+  color: var(--md-sys-color-on-primary-container);
+  overflow: hidden;
+}
+
+.avatar::after {
+  content: "";
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  border: 1px dashed color-mix(in srgb, var(--md-sys-color-primary) 35%, transparent);
+  opacity: 0.6;
+}
+
+.avatar-photo {
+  position: relative;
+  z-index: 1;
+  width: 168px;
+  height: 168px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: var(--md-sys-color-surface);
+  border: 4px solid rgba(255, 255, 255, 0.92);
+  box-shadow: 0 14px 30px -14px rgba(0, 0, 0, 0.5);
+}
+
+.avatar-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 16%;
+}
+
+.avatar-glyph {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  color: var(--md-sys-color-primary);
+  background: linear-gradient(160deg, var(--md-sys-color-surface), var(--md-sys-color-primary-container));
+}
+
+.avatar-glyph .material-symbols-rounded { font-size: 58px; line-height: 1; }
+.avatar-glyph b { font-size: 15px; font-weight: 800; letter-spacing: 0.12em; }
+
+.avatar .role {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: var(--md-sys-shape-corner-full);
+  background: var(--avatar-chip);
+  font-weight: 600;
+  font-size: 0.9375rem;
+  box-shadow: var(--md-sys-elevation-1);
+}
+
+.avatar .role .material-symbols-rounded {
+  font-size: 20px;
+  color: var(--md-sys-color-primary);
+}
+
+.teacher-info {
+  padding: clamp(28px, 4vw, 44px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.teacher-info h3 {
+  font-size: clamp(1.5rem, 1.25rem + 0.9vw, 1.875rem);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-bottom: 10px;
+}
+
+.teacher-info .note {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--md-sys-color-primary);
+  font-weight: 500;
+  font-size: 0.9375rem;
+  margin-bottom: 16px;
+}
+
+.teacher-info .note .material-symbols-rounded { font-size: 18px; }
+
+.teacher-info p {
+  color: var(--md-sys-color-on-surface-variant);
+  font-size: clamp(0.9375rem, 0.9rem + 0.2vw, 1rem);
+  line-height: 1.85;
+}
+
+/* ---------- 14. Services ---------- */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(16px, 2.4vw, 24px);
+}
+
+.service {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: clamp(22px, 2.8vw, 30px);
+}
+
+.service .icon-wrap {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+  border-radius: var(--md-sys-shape-corner-lg);
+  background: var(--md-sys-color-tertiary-container);
+  color: var(--md-sys-color-on-tertiary-container);
+  transition: transform var(--md-sys-motion-duration-medium) var(--md-sys-motion-standard);
+}
+
+.service:hover .icon-wrap { transform: scale(1.06) rotate(-4deg); }
+
+.service .icon-wrap .material-symbols-rounded {
+  font-size: 26px;
+  font-variation-settings: 'FILL' 1;
+}
+
+.service h4 {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+  letter-spacing: 0;
+}
+
+.service p {
+  color: var(--md-sys-color-on-surface-variant);
+  font-size: 0.9375rem;
+  line-height: 1.7;
+}
+
+/* ---------- 15. Treaties ---------- */
+.treaties-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: clamp(16px, 2.4vw, 24px);
+}
+
+.treaty-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: clamp(26px, 3.4vw, 36px);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.treaty-card:focus-visible { outline-offset: 4px; }
+
+.treaty-card .icon {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  margin-bottom: 18px;
+  border-radius: var(--md-sys-shape-corner-lg);
+  background: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+  transition: transform var(--md-sys-motion-duration-medium) var(--md-sys-motion-standard),
+              border-radius var(--md-sys-motion-duration-medium) var(--md-sys-motion-standard);
+}
+
+.treaty-card:hover .icon { transform: translateY(-2px) scale(1.04); border-radius: 30% 30% 30% 30%; }
+
+.treaty-card .icon .material-symbols-rounded {
+  font-size: 30px;
+  font-variation-settings: 'FILL' 1;
+}
+
+.treaty-card h3 {
+  font-size: 1.1875rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  letter-spacing: -0.005em;
+}
+
+.treaty-card p {
+  color: var(--md-sys-color-on-surface-variant);
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  margin-bottom: 20px;
+  flex: 1;
+}
+
+.treaty-card .btn-text {
+  gap: 4px;
+  color: var(--md-sys-color-primary);
+  font-weight: 600;
+  padding: 0;
+  height: auto;
+}
+
+.treaty-card .btn-text .material-symbols-rounded {
+  font-size: 18px;
+  transition: transform var(--md-sys-motion-duration-short) linear;
+}
+
+.treaty-card:hover .btn-text .material-symbols-rounded { transform: translateX(4px); }
+
+/* ---------- 16. Pricing table ---------- */
+.table-card {
+  overflow: hidden;
+  border-radius: var(--md-sys-shape-corner-xl);
+}
+
+.table-card:hover { transform: none; }
+
+.table-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: var(--md-sys-color-outline-variant) transparent;
+}
+
+.table-wrap::-webkit-scrollbar { height: 10px; }
+.table-wrap::-webkit-scrollbar-thumb {
+  background: var(--md-sys-color-outline-variant);
+  border-radius: var(--md-sys-shape-corner-full);
+}
+
+table {
+  width: 100%;
+  min-width: 620px;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--md-sys-color-surface-container-high);
+  color: var(--md-sys-color-on-surface);
+  padding: 16px clamp(16px, 2.4vw, 26px);
+  text-align: left;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+tbody td {
+  padding: 16px clamp(16px, 2.4vw, 26px);
+  border-top: 1px solid var(--md-sys-color-outline-variant);
+  color: var(--md-sys-color-on-surface);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+
+tbody tr {
+  transition: background-color var(--md-sys-motion-duration-short) linear;
+}
+
+tbody tr:hover { background: var(--state-primary-hover); }
+tbody tr:focus-within { background: var(--state-primary-hover); }
+
+td.price {
+  font-weight: 700;
+  color: var(--md-sys-color-primary);
+  white-space: nowrap;
+}
+
+.disclaimer-note {
+  padding: 18px clamp(16px, 2.4vw, 26px) 22px;
+  text-align: center;
+  color: var(--md-sys-color-on-surface-variant);
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  border-top: 1px dashed var(--md-sys-color-outline-variant);
+}
+
+/* ---------- 16b. Partner ---------- */
+.partner-card { padding: clamp(22px, 3vw, 32px); }
+.partner-card:hover {
+  transform: none;
+  border-color: var(--md-sys-color-outline-variant);
+  box-shadow: none;
+}
+
+.partner-head {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.partner-logo {
+  width: 84px;
+  height: 84px;
+  flex: 0 0 auto;
+  object-fit: contain;
+  background: #ffffff;
+  border: 1px solid var(--md-sys-color-outline-variant);
+  border-radius: var(--md-sys-shape-corner-lg);
+  padding: 10px;
+  box-shadow: var(--md-sys-elevation-1);
+}
+
+.partner-id { flex: 1 1 220px; min-width: 0; }
+.partner-id h3 {
+  margin: 0 0 4px;
+  font-size: clamp(1.1rem, 1rem + 0.45vw, 1.3rem);
+  font-weight: 600;
+  letter-spacing: -0.005em;
+}
+.partner-en {
+  font-size: 0.78rem;
+  line-height: 1.6;
+  letter-spacing: 0.04em;
+  color: var(--md-sys-color-on-surface-variant);
+}
+
+.partner-btn { flex: 0 0 auto; text-decoration: none; white-space: nowrap; }
+
+.partner-desc {
+  margin: 18px 0 14px;
+  color: var(--md-sys-color-on-surface-variant);
+  font-size: 0.9375rem;
+  line-height: 1.85;
+}
+.partner-desc strong { color: var(--md-sys-color-on-surface); font-weight: 600; }
+
+.partner-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+.partner-tags .md-chip {
+  background: var(--md-sys-color-surface-container-low);
+  border-color: var(--md-sys-color-outline-variant);
+  color: var(--md-sys-color-on-surface-variant);
+}
+.partner-tags .md-chip .material-symbols-rounded { color: var(--md-sys-color-primary); }
+
+.partner-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.partner-gallery figure {
+  margin: 0;
+  overflow: hidden;
+  background: var(--md-sys-color-surface-container-low);
+  border: 1px solid var(--md-sys-color-outline-variant);
+  border-radius: var(--md-sys-shape-corner-lg);
+}
+.partner-gallery img {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  object-position: center;
+}
+.partner-gallery figcaption {
+  padding: 10px 14px;
+  font-size: 0.8rem;
+  line-height: 1.65;
+  color: var(--md-sys-color-on-surface-variant);
+}
+
+.partner-note {
+  margin: 14px 0 0;
+  font-size: 0.78rem;
+  line-height: 1.7;
+  color: var(--md-sys-color-on-surface-variant);
+}
+
+@media (max-width: 680px) {
+  .partner-gallery { grid-template-columns: minmax(0, 1fr); }
+  .partner-gallery img { height: 200px; }
+}
+@media (max-width: 560px) {
+  .partner-head { align-items: flex-start; }
+  .partner-logo { width: 72px; height: 72px; padding: 8px; }
+  .partner-btn { width: 100%; }
+}
+
+/* ---------- 17. Footer ---------- */
+footer {
+  position: relative;
+  margin-top: clamp(32px, 6vw, 72px);
+  padding: clamp(44px, 6vw, 64px) 0 34px;
+  background: var(--footer-bg);
+  border-top: 1px solid var(--footer-line);
+  color: var(--footer-muted);
+  text-align: center;
+  overflow: hidden;
+}
+
+footer .f-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 16px;
+  font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+  font-weight: 600;
+  color: var(--footer-fg);
+}
+
+footer .f-brand .material-symbols-rounded {
+  font-size: 28px;
+  color: var(--footer-accent);
+}
+
+footer p {
+  font-size: 0.875rem;
+  margin-bottom: 6px;
+  line-height: 1.8;
+}
+
+footer .stats {
+  display: flex;
+  justify-content: center;
+  margin: 24px auto;
+  min-height: 40px;
+}
+footer .stats > * { border-radius: var(--md-sys-shape-corner-sm); max-width: 100%; }
+
+footer .disclaimer-text {
+  max-width: 720px;
+  margin: clamp(28px, 4vw, 44px) auto 0;
+  padding-top: 26px;
+  border-top: 1px solid var(--footer-line);
+  text-align: left;
+  font-size: 0.8125rem;
+  line-height: 1.9;
+  color: var(--footer-muted);
+}
+
+footer .disclaimer-text p { font-size: inherit; margin-bottom: 4px; }
+footer .disclaimer-text strong { color: var(--footer-fg); }
+
+footer .copyright {
+  margin-top: 22px;
+  font-size: 0.75rem;
+  color: var(--footer-muted);
+  opacity: 0.9;
+}
+footer .last-updated {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 10px;
+  font-size: 0.75rem;
+  line-height: 1.6;
+  color: var(--footer-muted);
+}
+
+footer .last-updated .material-symbols-rounded {
+  font-size: 15px;
+  opacity: 0.85;
+}
+
+footer .last-updated time { font-variant-numeric: tabular-nums; }
+
+/* related sites: pill links, same language as the math web site cards */
+.related-sites {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 22px auto 0;
+  font-size: 0.8125rem;
+  color: var(--footer-muted);
+}
+.related-sites .related-label { font-weight: 500; }
+.related-sites a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 12px 6px 10px;
+  border: 1px solid var(--footer-line);
+  border-radius: var(--md-sys-shape-corner-full);
+  background: var(--md-sys-color-surface-container-low);
+  color: var(--md-sys-color-primary);
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color var(--md-sys-motion-duration-short) linear,
+              border-color var(--md-sys-motion-duration-short) linear,
+              color var(--md-sys-motion-duration-short) linear;
+}
+.related-sites a:hover {
+  background: var(--md-sys-color-primary-container);
+  border-color: var(--md-sys-color-primary);
+  color: var(--md-sys-color-on-primary-container);
+}
+.related-sites a .material-symbols-rounded { font-size: 16px; }
+
+/* ---------- 18. FAB ---------- */
+.fab {
+  position: fixed;
+  right: clamp(16px, 3vw, 28px);
+  bottom: clamp(16px, 3vw, 28px);
+  z-index: 90;
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  border: 1px solid color-mix(in srgb, var(--md-sys-color-primary) 18%, var(--md-sys-color-outline-variant));
+  border-radius: var(--md-sys-shape-corner-lg);
+  background: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+  cursor: pointer;
+  overflow: hidden;
+  isolation: isolate;
+  box-shadow: var(--md-sys-elevation-3);
+  -webkit-tap-highlight-color: transparent;
+  transition: transform var(--md-sys-motion-duration-medium) var(--md-sys-motion-standard),
+              box-shadow var(--md-sys-motion-duration-short) linear,
+              border-radius var(--md-sys-motion-duration-medium) var(--md-sys-motion-standard);
+}
+
+.fab::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: currentColor;
+  opacity: 0;
+  transition: opacity var(--md-sys-motion-duration-short) linear;
+}
+
+.fab:hover { transform: translateY(-2px); box-shadow: var(--md-sys-elevation-4); border-radius: 26%; }
+.fab:hover::after { opacity: 0.08; }
+.fab:active { transform: scale(0.96); }
+.fab .material-symbols-rounded {
+  position: relative;
+  z-index: 1;
+  font-size: 26px;
+  font-variation-settings: 'FILL' 1;
+}
+
+/* ---------- 19. Snackbar ---------- */
+.md-snackbar {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  z-index: 210;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: min(520px, calc(100vw - 32px));
+  padding: 12px 16px;
+  border-radius: var(--md-sys-shape-corner-md);
+  background: var(--md-sys-color-inverse-surface);
+  color: var(--md-sys-color-inverse-on-surface);
+  box-shadow: var(--md-sys-elevation-3);
+  font-size: 0.875rem;
+  opacity: 0;
+  visibility: hidden;
+  transform: translate(-50%, 24px);
+  transition: opacity var(--md-sys-motion-duration-medium) linear,
+              transform var(--md-sys-motion-duration-medium) var(--md-sys-motion-standard),
+              visibility var(--md-sys-motion-duration-medium);
+}
+
+.md-snackbar.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 0);
+}
+
+.md-snackbar .material-symbols-rounded {
+  font-size: 22px;
+  color: var(--md-sys-color-inverse-primary);
+  font-variation-settings: 'FILL' 1;
+}
+
+.md-snackbar .snackbar-text { flex: 1; line-height: 1.45; }
+.md-snackbar .snackbar-title { font-weight: 600; margin-bottom: 2px; }
+.md-snackbar .snackbar-desc { opacity: 0.82; }
+
+.md-snackbar .action-btn {
+  flex-shrink: 0;
+  border: none;
+  background: transparent;
+  color: var(--md-sys-color-inverse-primary);
+  font-family: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding: 8px 10px;
+  border-radius: var(--md-sys-shape-corner-full);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color var(--md-sys-motion-duration-short) linear;
+}
+
+.md-snackbar .action-btn:hover {
+  background: color-mix(in srgb, var(--md-sys-color-inverse-primary) 14%, transparent);
+}
+
+/* ---------- 20. Dialog ---------- */
+.md-dialog-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(10, 14, 20, 0.48);
+  -webkit-backdrop-filter: blur(3px);
+  backdrop-filter: blur(3px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--md-sys-motion-duration-medium) linear,
+              visibility var(--md-sys-motion-duration-medium);
+}
+
+.md-dialog-overlay.show { opacity: 1; visibility: visible; }
+
+.md-dialog {
+  display: flex;
+  flex-direction: column;
+  width: min(640px, 100%);
+  max-height: min(86vh, 860px);
+  border-radius: var(--md-sys-shape-corner-xxl);
+  background: var(--md-sys-color-surface);
+  border: 1px solid var(--md-sys-color-outline-variant);
+  color: var(--md-sys-color-on-surface);
+  box-shadow: var(--md-sys-elevation-4);
+  transform: scale(0.94) translateY(12px);
+  opacity: 0;
+  transition: transform var(--md-sys-motion-duration-long) var(--md-sys-motion-standard),
+              opacity var(--md-sys-motion-duration-medium) linear;
+}
+
+.md-dialog-overlay.show .md-dialog { transform: scale(1) translateY(0); opacity: 1; }
+
+.md-dialog-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 18px 14px 24px;
+  border-bottom: 1px solid var(--md-sys-color-outline-variant);
+}
+
+.md-dialog-header .dialog-icon {
+  font-size: 28px;
+  color: var(--md-sys-color-primary);
+  font-variation-settings: 'FILL' 1;
+}
+
+.md-dialog-header h3 {
+  flex: 1;
+  font-size: clamp(1.125rem, 1rem + 0.6vw, 1.375rem);
+  font-weight: 600;
+  letter-spacing: -0.005em;
+}
+
+.md-icon-button {
+  position: relative;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--md-sys-color-on-surface-variant);
+  cursor: pointer;
+  transition: background-color var(--md-sys-motion-duration-short) linear;
+}
+
+.md-icon-button::before,
+.md-icon-button::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 16px;
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.md-icon-button::after { transform: translate(-50%, -50%) rotate(-45deg); }
+.md-icon-button:hover { background: var(--state-hover); }
+
+.md-dialog-body {
+  flex: 1;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 18px 24px 24px;
+  font-size: 0.9375rem;
+  line-height: 1.85;
+  color: var(--md-sys-color-on-surface);
+  scrollbar-width: thin;
+}
+
+.md-dialog-body::-webkit-scrollbar { width: 8px; }
+.md-dialog-body::-webkit-scrollbar-thumb {
+  background: var(--md-sys-color-outline-variant);
+  border-radius: 8px;
+}
+
+.md-dialog-body h4 {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  margin: 24px 0 12px;
+  padding-bottom: 8px;
+  color: var(--md-sys-color-primary);
+  border-bottom: 1px solid var(--md-sys-color-outline-variant);
+}
+
+.md-dialog-body p { margin-bottom: 12px; text-indent: 2em; }
+
+.md-dialog-body .doc-num {
+  text-align: center;
+  text-indent: 0;
+  font-weight: 600;
+  font-size: 0.9375rem;
+  letter-spacing: 0.02em;
+  color: var(--md-sys-color-on-surface-variant);
+  margin-bottom: 18px;
+}
+
+.md-dialog-body .article-num {
+  display: inline-block;
+  min-width: 3.4em;
+  margin-right: 6px;
+  font-weight: 700;
+  color: var(--md-sys-color-on-surface);
+}
+
+.md-dialog-body .seal {
+  margin-top: 26px;
+  padding: 20px;
+  border-radius: var(--md-sys-shape-corner-lg);
+  background: var(--md-sys-color-surface-container);
+  border: 1px dashed var(--md-sys-color-outline);
+}
+
+.md-dialog-body .seal p {
+  text-indent: 0;
+  margin-bottom: 8px;
+  font-weight: 500;
+  font-size: 0.875rem;
+}
+
+.md-dialog-body .stamp {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 8px 18px;
+  border-radius: var(--md-sys-shape-corner-sm);
+  background: var(--md-sys-color-error);
+  color: var(--md-sys-color-on-error);
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  transform: rotate(-4deg);
+  box-shadow: var(--md-sys-elevation-1);
+}
+
+.md-dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 12px 18px 18px;
+}
+
+.md-dialog-actions .btn-filled { height: 44px; padding: 0 20px; font-size: 0.875rem; }
+.md-dialog-actions .btn-text { height: 44px; padding: 0 18px; }
+
+/* ---------- 21. Reveal on scroll ---------- */
+.js .reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 640ms var(--md-sys-motion-standard),
+              transform 640ms var(--md-sys-motion-standard);
+}
+
+.js .reveal.is-visible { opacity: 1; transform: none; }
+
+.pain-grid > .reveal:nth-child(2) { transition-delay: 70ms; }
+.services-grid > .reveal:nth-child(2) { transition-delay: 60ms; }
+.services-grid > .reveal:nth-child(3) { transition-delay: 120ms; }
+.services-grid > .reveal:nth-child(4) { transition-delay: 180ms; }
+.treaties-grid > .reveal:nth-child(2) { transition-delay: 90ms; }
+
+/* ---------- 22. Responsive ---------- */
+@media (max-width: 960px) {
+  .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+  .hero-visual { max-width: 560px; width: 100%; margin: 0 auto; }
+  .about-grid { grid-template-columns: minmax(0, 1fr); }
+  .teacher-card { grid-template-columns: minmax(0, 1fr); }
+  .avatar { flex-direction: row; justify-content: flex-start; padding: 24px; gap: 16px; }
+  .avatar-photo { width: 104px; height: 104px; border-width: 3px; }
+  .avatar::after { display: none; }
+}
+
+@media (max-width: 1024px) {
+  :root { --app-bar-h: 96px; }
+  .nav-inner {
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: center;
+    gap: 0;
+    height: auto;
+    padding-top: 6px;
+  }
+  .brand { height: 44px; }
+  .nav-links {
+    flex-wrap: wrap;
+    margin: 0 calc(var(--gutter) * -1);
+    padding: 2px var(--gutter) 10px;
+    gap: 4px;
+    overflow: visible;
+  }
+  .nav-links a { padding: 7px 12px; font-size: 0.8125rem; }
+  .nav-links a .material-symbols-rounded { font-size: 16px; }
+}
+
+@media (max-width: 760px) {
+  .hero { margin-top: 14px; padding: 34px 0 38px; }
+  .hero-grid { text-align: center; gap: 28px; }
+  .hero p { margin: 0 auto; }
+  .cta-group { justify-content: center; }
+  .chip-group { justify-content: center; }
+  .hero-visual { aspect-ratio: 4 / 3; }
+  .about-inset { left: 10px; bottom: 10px; width: 42%; border-width: 4px; }
+  .sec-title h2::after { margin-top: 14px; }
+  .pain-grid, .services-grid { grid-template-columns: minmax(0, 1fr); }
+  .pain-banner { flex-direction: column; text-align: center; gap: 12px; }
+  .pain-banner p { text-align: center; }
+  .teacher-card .avatar { justify-content: center; flex-direction: column; text-align: center; }
+  table { min-width: 560px; }
+}
+
+@media (max-width: 375px) {
+  .nav-links { gap: 3px; padding-bottom: 8px; }
+  .nav-links a { gap: 4px; padding: 6px 9px; font-size: 0.75rem; }
+  .nav-links a .material-symbols-rounded { font-size: 15px; }
+}
+
+@media (max-width: 480px) {
+  :root { --gutter: 18px; }
+  .hero { margin-top: 12px; padding: 28px 0 32px; }
+  .hero h1 { font-size: clamp(1.75rem, 1.35rem + 2.4vw, 2.125rem); }
+  .hero .tag { margin-bottom: 18px; }
+  .cta-group { gap: 10px; margin-top: 26px; }
+  .cta-group > * { flex: 1 1 auto; }
+  .btn-filled, .btn-tonal, .btn-outlined { padding: 0 18px; }
+  .md-chip { font-size: 0.75rem; padding: 6px 12px 6px 10px; }
+  .md-dialog { max-height: 90vh; }
+  .md-dialog-actions { flex-direction: column-reverse; }
+  .md-dialog-actions > * { width: 100%; }
+  .fab { width: 54px; height: 54px; }
+  .md-snackbar { bottom: 16px; padding: 10px 12px; }
+}
+
+/* ---------- 23. Motion & print ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+  .js .reveal { opacity: 1; transform: none; }
+}
+
+@media print {
+  nav.top-app-bar, .fab, .disclaimer-banner, .announcement-banner,
+  .md-snackbar, .md-dialog-overlay, .scroll-progress { display: none !important; }
+  body { background: #fff; }
+  header.hero, section.surface, footer { background: #fff !important; }
+  .md-card { box-shadow: none; border: 1px solid #ccc; }
+  .js .reveal { opacity: 1; transform: none; }
+}
+
+/* ---------- Promo video ---------- */
+.promo-card {
+  overflow: hidden;
+  border-radius: var(--md-sys-shape-corner-xxl);
+  background: var(--md-sys-color-surface-container-lowest);
+}
+
+.promo-card:hover { transform: none; }
+
+.promo-video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #0b1c33;
+}
+
+.promo-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 18px;
+  padding: 18px 24px 22px;
+}
+
+.promo-meta b { font-size: 16px; color: var(--md-sys-color-on-surface); }
+.promo-meta span { font-size: 13px; color: var(--md-sys-color-on-surface-variant); }
+</style>
+
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+</head>
+<body id="top">
+
+<nav class="top-app-bar" id="topBar">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="狗屁数学补习班 · 官网">
+      <span class="brand-logo" aria-hidden="true"></span>
+      <span class="brand-name">狗屁<span>数学</span>补习班</span>
+      <span class="brand-tag">官网</span>
+    </a>
+    <div class="nav-links" role="navigation" aria-label="主导航">
+      <a href="#pain"><span class="material-symbols-rounded" aria-hidden="true">psychology</span>痛点</a>
+      <a href="#about"><span class="material-symbols-rounded" aria-hidden="true">info</span>介绍</a>
+      <a href="#teacher"><span class="material-symbols-rounded" aria-hidden="true">person</span>讲师</a>
+      <a href="#services"><span class="material-symbols-rounded" aria-hidden="true">room_service</span>服务</a>
+      <a href="#treaties"><span class="material-symbols-rounded" aria-hidden="true">gavel</span>条约</a>
+      <a href="#pricing"><span class="material-symbols-rounded" aria-hidden="true">payments</span>价格</a>
+      <a href="#partner"><span class="material-symbols-rounded" aria-hidden="true">handshake</span>合作伙伴</a>
+      <a href="https://tmpgpbxb.github.io/math/"><span class="material-symbols-rounded" aria-hidden="true">calculate</span>数学工具</a>
+    </div>
+  </div>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+</nav>
+
+<div class="disclaimer-banner" role="note">
+  <span class="material-symbols-rounded" aria-hidden="true">warning</span>
+  <span><strong>郑重声明：</strong>本页面为纯属虚构的恶搞/娱乐性质页面。不存在任何真实的招生、收费或教育培训业务。请勿当真，切勿转账！</span>
+</div>
+
+<a href="https://tmpgpbxb.github.io/zhaosheng/" class="announcement-banner">
+  <span class="ann-main">
+    <img class="ann-icon" src="assets/speaker.png" alt="" width="448" height="358" aria-hidden="true" decoding="async">
+    <span class="ann-text">2027 秋季"渡劫"招生简章已发布！点击查看入学测试与报名协议</span>
+  </span>
+  <span class="ann-badge">NEW</span>
+</a>
+
+<main>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="tag">
+        <span class="material-symbols-rounded" aria-hidden="true">auto_awesome</span>
+        专攻初中数学 · 提分辅导
+      </div>
+      <h1>狗屁补习班<span class="accent">官方网站</span></h1>
+      <p>一间从侏罗纪开到现在的初中数学补习班，把每一道题讲明白，让学生学得便利，家长想得安心。</p>
+      <div class="cta-group">
+        <a class="btn-filled ripple" href="#pricing">
+          <span class="material-symbols-rounded" aria-hidden="true">receipt_long</span>查看课程价格
+        </a>
+        <a class="btn-tonal ripple" href="#treaties">
+          <span class="material-symbols-rounded" aria-hidden="true">description</span>查看条约
+        </a>
+        <a class="btn-outlined ripple" href="https://tmpgpbxb.github.io/math/">
+          <span class="material-symbols-rounded" aria-hidden="true">calculate</span>数学工具
+        </a>
+      </div>
+      <div class="chip-group">
+        <span class="md-chip outline"><span class="material-symbols-rounded" aria-hidden="true">check_circle</span>零基础友好</span>
+        <span class="md-chip outline"><span class="material-symbols-rounded" aria-hidden="true">hail</span>免费大马接送</span>
+        <span class="md-chip outline"><span class="material-symbols-rounded" aria-hidden="true">lunch_dining</span>附赠肚皮味锅盔</span>
+        <span class="md-chip outline"><span class="material-symbols-rounded" aria-hidden="true">hotel</span>25小时留宿</span>
+      </div>
+    </div>
+    <figure class="hero-visual">
+      <img src="assets/storefront.jpg" alt="狗屁补习班门店招牌" width="1032" height="590" fetchpriority="high" decoding="async">
+    </figure>
+  </div>
+</header>
+
+<section id="pain">
+  <div class="wrap">
+    <div class="sec-title reveal">
+      <h2>当你的孩子初中数学学的像狗屁一样怎么办？</h2>
+      <div class="sub">初中数学跟不上，问题往往出在方法和节奏上</div>
+    </div>
+    <div class="pain-grid">
+      <div class="pain-card md-card reveal">
+        <div class="q"><span class="material-symbols-rounded" aria-hidden="true">help_outline</span>你是否觉得你的孩子初中数学学的像狗屁一样？</div>
+        <p>上课听得懂，做题就卡住，公式记不牢，错题反复出现。</p>
+      </div>
+      <div class="pain-card md-card reveal">
+        <div class="q"><span class="material-symbols-rounded" aria-hidden="true">help_outline</span>你是否觉得你的孩子初中数学没救了？</div>
+        <p>基础不扎实，难点越积越多，越往后越难追上进度。</p>
+      </div>
+    </div>
+    <div class="pain-banner reveal">
+      <span class="material-symbols-rounded" aria-hidden="true">emoji_emotions</span>
+      <p>那你就找对人了，快来狗屁补习班，保证让孩子考不上普高，考不上职高，考不上重高！</p>
+    </div>
+    <figure class="pain-figure reveal">
+      <img src="assets/baby.png" alt="一脸困惑的家长" width="1024" height="874" loading="lazy" decoding="async">
+    </figure>
+  </div>
+</section>
+
+<section class="surface" id="about">
+  <div class="wrap">
+    <div class="sec-title reveal">
+      <h2>介绍狗屁补习班</h2>
+      <div class="sub">一间专注初中数学的老牌辅导机构</div>
+    </div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <h3>侏罗纪老牌团队，优质教学资源</h3>
+        <p>狗屁补习班，一间从侏罗纪开到现在的初中数学补习班，由 山乞 与 锅盔之父 开创。</p>
+        <p>狗屁补习班，拥有优质的教学资源，离君兰中学校区近，是君中 1亿+ 家长的优先选择。</p>
+      </div>
+      <div class="reveal">
+        <div class="about-media">
+          <div class="about-photo about-emblem" role="img" aria-label="狗屁补习班">
+            <span class="material-symbols-rounded" aria-hidden="true">school</span>
+            <b>狗屁补习班</b>
+            <small>侏罗纪老牌 · 初中数学</small>
+          </div>
+          <img class="about-inset" src="assets/guokui.jpg" alt="锅盔" width="474" height="314" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="teacher">
+  <div class="wrap">
+    <div class="sec-title reveal">
+      <h2>为什么我们值得信赖？</h2>
+      <div class="sub">先来认识我们的金牌讲师</div>
+    </div>
+    <div class="teacher-card md-card reveal">
+      <div class="avatar">
+        <div class="avatar-photo avatar-glyph" role="img" aria-label="金牌讲师">
+          <span class="material-symbols-rounded" aria-hidden="true">cast_for_education</span>
+          <b>荣</b>
+        </div>
+        <div class="role"><span class="material-symbols-rounded" aria-hidden="true">military_tech</span>金牌讲师 · 荣哥</div>
+      </div>
+      <div class="teacher-info">
+        <h3>荣哥</h3>
+        <div class="note"><span class="material-symbols-rounded" aria-hidden="true">info</span>一线教学经验，擅长把难题讲通俗</div>
+        <p>先来介绍我们的金牌讲师：荣哥。看完相关影像资料，你就会哑口无言。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="promo">
+  <div class="wrap">
+    <div class="sec-title reveal">
+      <h2>狗屁补习班宣传片</h2>
+      <div class="sub">2026 新版 · 代码逐帧渲染 · 没有 PPT</div>
+    </div>
+    <div class="promo-card md-card reveal">
+      <video class="promo-video" controls playsinline preload="metadata" poster="assets/promo-poster.jpg">
+        <source src="assets/promo-2026.mp4" type="video/mp4">
+        你的浏览器不支持视频播放，请<a href="assets/promo-2026.mp4">直接下载宣传片</a>。
+      </video>
+      <div class="promo-meta">
+        <b>狗屁补习班 · 2026 宣传片</b>
+        <span>约 85 秒 · 1080p · 原创 BGM 与配音</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-title reveal">
+      <h2>狗屁补习班附加服务</h2>
+      <div class="sub">学生只管努力，剩下的都交给狗屁补习班</div>
+    </div>
+    <div class="services-grid">
+      <div class="service md-card reveal">
+        <div class="icon-wrap"><span class="material-symbols-rounded" aria-hidden="true">lunch_dining</span></div>
+        <div>
+          <h4>附带早中午餐</h4>
+          <p>我们说过："学生只管努力，剩下的都交给狗屁补习班"。所以我们还附带早中午餐。</p>
+        </div>
+      </div>
+      <div class="service md-card reveal">
+        <div class="icon-wrap"><span class="material-symbols-rounded" aria-hidden="true">hotel</span></div>
+        <div>
+          <h4>全天25小时服务留宿</h4>
+          <p>狗屁补习班由于是全天25小时服务，所以我们也允许有需要的学生直接在狗屁补习班睡觉。</p>
+        </div>
+      </div>
+      <div class="service md-card reveal">
+        <div class="icon-wrap"><span class="material-symbols-rounded" aria-hidden="true">hail</span></div>
+        <div>
+          <h4>免费大马接送</h4>
+          <p>若学生不方便接送，我们可以派出大马以接送你的孩子（无需费用）。</p>
+        </div>
+      </div>
+      <div class="service md-card reveal">
+        <div class="icon-wrap"><span class="material-symbols-rounded" aria-hidden="true">verified_user</span></div>
+        <div>
+          <h4>让学生便利，家长安心</h4>
+          <p>我们秉承"学生只管努力，剩下的都交给狗屁补习班"的原则，让学生学的便利，家长想的安心。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="surface" id="treaties">
+  <div class="wrap">
+    <div class="sec-title reveal">
+      <h2>入学条约查看</h2>
+      <div class="sub">在报名前，请仔细阅读以下重要条约</div>
+    </div>
+    <div class="treaties-grid">
+      <article class="treaty-card md-card reveal ripple" role="button" tabindex="0" aria-haspopup="dialog" data-open-dialog="dialog1">
+        <div class="icon"><span class="material-symbols-rounded" aria-hidden="true">edit_note</span></div>
+        <h3>自愿放弃普高承诺书</h3>
+        <p>这是一份具有"法律效力"的承诺书，签署后即表示您自愿放弃孩子考取普通高中的权利。请务必慎重考虑。</p>
+        <div class="btn-text">查看详情 <span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></div>
+      </article>
+      <article class="treaty-card md-card reveal ripple" role="button" tabindex="0" aria-haspopup="dialog" data-open-dialog="dialog2">
+        <div class="icon"><span class="material-symbols-rounded" aria-hidden="true">hail</span></div>
+        <h3>大马饲料费代缴协议</h3>
+        <p>如果您选择大马接送服务，需要签署此协议，了解大马的饲料费、精神抚慰费等相关费用标准。</p>
+        <div class="btn-text">查看详情 <span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <div class="sec-title reveal">
+      <h2>初中数学补习价格表</h2>
+      <div class="sub">下面是初中数学补习的价格表</div>
+    </div>
+    <div class="table-card md-card reveal">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">课程类型</th>
+              <th scope="col">适合人群</th>
+              <th scope="col">收费标准</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>72 分以下基础班</td>
+              <td>基础薄弱，知识点漏洞大</td>
+              <td class="price">90 元 / 课时</td>
+            </tr>
+            <tr>
+              <td>96 分以下巩固班</td>
+              <td>有基础，做题容易丢分</td>
+              <td class="price">180 元 / 课时</td>
+            </tr>
+            <tr>
+              <td>108 分以下作业晚辅班</td>
+              <td>主要完成作业、习惯养成</td>
+              <td class="price">60 元 / 晚</td>
+            </tr>
+            <tr>
+              <td>培优冲刺班</td>
+              <td>冲击高分，专项题型训练</td>
+              <td class="price">200 元 / 次</td>
+            </tr>
+            <tr>
+              <td>狗屁专属班</td>
+              <td>30 分以下长期系统辅导，包含三餐、留宿、接送全套服务</td>
+              <td class="price">1980 元 / 月</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="disclaimer-note">注：表中价格为示例参考数据，实际课程与费用请到荣哥办公室当面沟通确认。</div>
+    </div>
+  </div>
+</section>
+
+
+<section class="surface" id="partner">
+  <div class="wrap">
+    <div class="sec-title reveal">
+      <h2>合作伙伴</h2>
+      <div class="sub">一个负责把学生喂饱，一个负责把大马喂饱</div>
+    </div>
+    <div class="md-card partner-card reveal">
+      <div class="partner-head">
+        <img class="partner-logo" src="assets/logo-greenbelt.svg" alt="绿化带食品供应无限公司 Logo" width="84" height="84" decoding="async">
+        <div class="partner-id">
+          <h3>绿化带食品供应无限公司</h3>
+          <div class="partner-en">GREENBELT FOODS ∞ · 自公元前 2070 年 · 城市绿化带的源头公司</div>
+        </div>
+        <a class="btn-filled partner-btn ripple" href="https://tmpgpbxb.github.io/lvhuadai/" target="_blank" rel="noopener"><span class="material-symbols-rounded" aria-hidden="true">open_in_new</span>访问合作伙伴官网</a>
+      </div>
+      <p class="partner-desc">狗屁补习班的战略合作伙伴。我们专攻初中数学，他们专供绿化带：<strong>学生餐</strong>里的绿化带菜品、<strong>大马</strong>的专供口粮、课间加餐联名盒，以及大马接送能量站，都由合作伙伴提供。双方本着“量大管饱、课间加餐”的原则，建立了长期（且离谱）的合作关系。</p>
+      <div class="partner-tags">
+        <span class="md-chip"><span class="material-symbols-rounded" aria-hidden="true">restaurant</span>学生餐 · 荤素搭配</span>
+        <span class="md-chip"><span class="material-symbols-rounded" aria-hidden="true">grass</span>大马饲料 · 甲方自费</span>
+        <span class="md-chip"><span class="material-symbols-rounded" aria-hidden="true">lunch_dining</span>课间加餐盒 · 3 锅盔 / 盒</span>
+        <span class="md-chip"><span class="material-symbols-rounded" aria-hidden="true">local_shipping</span>大马接送能量站</span>
+      </div>
+      <div class="partner-gallery">
+        <figure>
+          <img src="assets/meal-tray.jpg" alt="学生餐：锅盔、米饭、肚皮肉、绿化带和绿色饮品" width="1600" height="1168" loading="lazy" decoding="async">
+          <figcaption>学生餐：肉类（肚皮）+ 米面（锅盔）+ 饮品（马尿）+ 绿化带</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/horse.jpg" alt="大马在草地上吃草" width="1800" height="1200" loading="lazy" decoding="async">
+          <figcaption>大马：狗屁补习班唯一指定接送用交通工具，口粮由合作伙伴专供</figcaption>
+        </figure>
+      </div>
+      <p class="partner-note">注：双方均为虚构恶搞设定，不存在真实业务；绿化带不是食品，请勿当真。</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-brand">
+      <span class="material-symbols-rounded" aria-hidden="true">school</span>
+      狗屁数学补习班
+    </div>
+    <p>专攻初中数学 · 就近走读 · 贴心配套服务</p>
+    <p>招生热线：191 9178 1313</p>
+
+    <div class="stats">
+  <script src="https://www.stats4u.net/s4u.js"
+          data-id="8793744698"
+          data-style="950"
+          data-params="form=panel&c1=f5f5f5&c2=0084ff&el=1,2,3,4,5,6&t=%E8%A2%AB%E9%AA%97%E7%9A%84%E6%89%8E%E5%95%A4%E6%95%B0"
+          data-screen="1"
+          async>
+  </script>
+</div>
+
+    <div class="disclaimer-text">
+      <p><strong>【法律与免责声明】</strong></p>
+      <p>1. 本网站所有内容均为创作者出于娱乐、恶搞或编程练习目的而虚构，与现实中的任何真实教育机构、个人均无关联。</p>
+      <p>2. 本网站不提供任何真实的教育培训服务，不涉及任何真实的商业交易、收费或报名行为。</p>
+      <p>3. 任何因误信本网站内容而产生的误解、行为或损失，本网站及创作者概不负责。请未成年人及家长理性看待，切勿当真。</p>
+    </div>
+    <nav class="related-sites" aria-label="相关站点">
+      <span class="related-label">相关站点：</span>
+      <a href="https://tmpgpbxb.github.io/zhaosheng/"><span class="material-symbols-rounded" aria-hidden="true">campaign</span>招生网站</a>
+      <a href="https://tmpgpbxb.github.io/math/"><span class="material-symbols-rounded" aria-hidden="true">calculate</span>狗屁数学（网页版 / 下载）</a>
+      <a href="https://tmpgpbxb.github.io/lvhuadai/"><span class="material-symbols-rounded" aria-hidden="true">storefront</span>绿化带食品（合作伙伴）</a>
+    </nav>
+    <p class="copyright">© 2026 狗屁补习班恶搞项目组 · 仅供娱乐 · Material 3 Design</p>
+    <p class="last-updated"><span class="material-symbols-rounded" aria-hidden="true">update</span>最后更新 <time id="lastUpdated" datetime="2026-12-19T17:28+08:00">2026 年 12 月 19 日 17:28</time></p>
+  </div>
+</footer>
+
+<button class="fab" type="button" data-scroll-to="#treaties" title="查看条约" aria-label="查看条约">
+  <span class="material-symbols-rounded" aria-hidden="true">gavel</span>
+</button>
+
+<div id="snackbar" class="md-snackbar" role="status" aria-live="polite">
+  <span class="material-symbols-rounded" aria-hidden="true">check_circle</span>
+  <div class="snackbar-text">
+    <div class="snackbar-title">提示</div>
+    <div class="snackbar-desc">请仔细阅读条约内容，签署后概不退还（虽然本来就没有钱）。</div>
+  </div>
+  <button class="action-btn" type="button" data-snackbar-close>知道了</button>
+</div>
+
+<!-- Dialog 1 -->
+<div id="dialog1" class="md-dialog-overlay" aria-hidden="true">
+  <div class="md-dialog" role="dialog" aria-modal="true" aria-labelledby="dialog1-title">
+    <div class="md-dialog-header">
+      <span class="material-symbols-rounded dialog-icon" aria-hidden="true">edit_note</span>
+      <h3 id="dialog1-title">自愿放弃普高承诺书</h3>
+      <button class="md-icon-button" type="button" data-close-dialog aria-label="关闭"></button>
+    </div>
+    <div class="md-dialog-body">
+      <p class="doc-num">编号：GP-2026-114514</p>
+
+      <h4>第一章 总则</h4>
+      <p><span class="article-num">第一条</span>本承诺书由"狗屁补习班"（以下简称"甲方"）与学生监护人（以下简称"乙方"）共同签署，具有不可撤销的法律效力（虽然并没有）。签署地点为甲方位于君兰中学正对面的荣哥办公室，签署时间为一个乙方事后无论如何都想不起来的下午。</p>
+      <p><span class="article-num">第二条</span>乙方在此郑重声明：经充分考虑、反复权衡、夜观天象及求神拜佛后，自愿放弃其子女考取普通高中的权利与义务，并在此基础上进一步放弃职高、重高、技校、中专、五年一贯制、三加二、国际班、艺考、体考、强基计划以及一切已知与未知的升学路径。</p>
+      <p><span class="article-num">第三条</span>本承诺书所称"普高"，指普通高级中学；所称"职高"，指职业高级中学；所称"重高"，指重点高级中学；所称"任何高"，指乙方子女未来可能考上的、尚未被命名的任何一所学校。为免歧义，上述范围包括但不限于：民办高中、国际学校、海外高中，以及乙方亲戚口中"别人家孩子"所就读的那一所。</p>
+      <p><span class="article-num">第四条</span>甲方承诺以"把每一道题讲明白"为最高宗旨，秉持"学生只管努力，剩下的都交给狗屁补习班"的基本原则，提供初中数学辅导、三餐、留宿、大马接送等全套服务。甲方不承诺提分，不承诺上岸，不承诺渡劫成功；甲方仅承诺不抛弃、不放弃、不退款。</p>
+
+      <h4>第二章 权利与义务</h4>
+      <p><span class="article-num">第五条</span>甲方有权在授课过程中使用"态度决定高度""你们只管努力"等核心语录对学生进行高强度精神鼓舞，每日不少于三十次。乙方不得以"孩子已经会背了"为由请求减少语录次数，亦不得在旁记录每次重复的间隔时间。</p>
+      <p><span class="article-num">第六条</span>甲方有权要求学生默写上述语录。错一字扣 TREE(3) 分，分数不足者需在次日早餐时向荣哥当面朗诵全文，朗诵期间不得咀嚼锅盔，不得喝水，不得以咳嗽示意自己需要喝水。</p>
+      <p><span class="article-num">第七条</span>乙方应按月足额缴纳学费，配合甲方完成入学测试、锅盔耐力测试、御马飞行考核等全部流程，并在考核失败后自愿接受"再考一次"的安排。再考仍失败的，参照前句执行。</p>
+      <p><span class="article-num">第八条</span>乙方承诺不在家长群内散布"补习班不靠谱""荣哥讲的听不懂""大马有异味"等不利于甲方的言论。确有必要表达的，应事先与荣哥办公室当面沟通，沟通时长不少于两小时，且全程不得录音。</p>
+      <p><span class="article-num">第九条</span>乙方子女在补习班期间产生的所有错题、草稿纸、涂鸦，以及写满"我不会"的便利贴，均归甲方所有。甲方有权将其装订成册，作为教学成果在家长会上对外展示，展示时不得遮挡乙方子女的姓名。</p>
+
+      <h4>第三章 违约责任</h4>
+      <p><span class="article-num">第十条</span>乙方违反本承诺书任一条款的，应向甲方支付违约金。违约金以锅盔计价，汇率十比一，即十元人民币折合一个肚皮味锅盔；违约金上限为乙方家中当月剩余的米面粮油，甲方上门自取，运费另计。</p>
+      <p><span class="article-num">第十一条</span>乙方子女在中考中意外考取普通高中的，视为乙方严重违约。乙方应在放榜之日起三日内携带录取通知书原件到荣哥办公室，向大马当面朗读并致歉；经甲方同意，可将录取通知书折成纸飞机在操场放飞，作为补救措施。</p>
+      <p><span class="article-num">第十二条</span>乙方要求退费的，甲方概不受理。乙方确实无法继续学习的，可申请转为助教，主要负责每天给荣哥放狗屁和喂大马，包吃包住，被马踹死不负责。</p>
+      <p><span class="article-num">第十三条</span>乙方子女在校期间如被同学问及"你补的那个班怎么样"，应回答"还行"。回答"就那样"的，视为消极履约，按第十条处理；回答"挺好的"的，属于虚假宣传，同样按第十条处理。</p>
+
+      <h4>第四章 附则</h4>
+      <p><span class="article-num">第十四条</span>本承诺书未尽事宜，由甲乙双方在荣哥办公室当面协商解决。协商不成的，提交大马裁决；大马的裁决为终局裁决，不得上诉，不得申诉，不得在马厩门口静坐。</p>
+      <p><span class="article-num">第十五条</span>本承诺书一式两份，甲方执一份，乙方执一份，大马蹄印一份，三份具有同等法律效力（同样没有）。乙方执有的一份因打印机缺墨可能字迹模糊，一切以甲方执有者为准。</p>
+      <p><span class="article-num">第十六条</span>本承诺书的最终解释权归狗屁补习班所有。如本承诺书与常识冲突，以本承诺书为准；如本承诺书与荣哥的心情冲突，以荣哥的心情为准；如荣哥的心情与大马的心情冲突，以大马为准。</p>
+
+      <div class="seal">
+        <p>甲方（盖章）：狗屁补习班</p>
+        <p>乙方（签字）：___________</p>
+        <p>签署日期：2026 年 ___ 月 ___ 日</p>
+        <div class="stamp">已审批 荣哥</div>
+      </div>
+</div>
+    <div class="md-dialog-actions">
+      <button class="btn-text" type="button" data-close-dialog>我已阅读（并不）</button>
+      <button class="btn-filled" type="button" data-sign="dialog1">签署并放弃普高</button>
+    </div>
+  </div>
+</div>
+
+<!-- Dialog 2 -->
+<div id="dialog2" class="md-dialog-overlay" aria-hidden="true">
+  <div class="md-dialog" role="dialog" aria-modal="true" aria-labelledby="dialog2-title">
+    <div class="md-dialog-header">
+      <span class="material-symbols-rounded dialog-icon" aria-hidden="true">hail</span>
+      <h3 id="dialog2-title">大马饲料费代缴协议</h3>
+      <button class="md-icon-button" type="button" data-close-dialog aria-label="关闭"></button>
+    </div>
+    <div class="md-dialog-body">
+      <p class="doc-num">协议编号：HORSE-114514</p>
+
+      <h4>第一条 定义</h4>
+      <p><span class="article-num">1.1</span>"大马"指甲方名下唯一指定接送用交通工具，品种不详，脾气暴躁，身高约 1.8 米（不含鬃毛），体重约 400 公斤（心情好时）至 800 公斤（心情不好时）。大马不具有机动车牌照，不受《道路交通安全法》调整，其行驶轨迹以现场观察为准。</p>
+      <p><span class="article-num">1.2</span>"饲料"指维持大马正常运转所需的一切物质，包括但不限于：青草、胡萝卜、学生的暑假作业、以及家长的血压。</p>
+      <p><span class="article-num">1.3</span>"代缴"指乙方委托甲方代为采购、运输、投喂上述饲料，并按月向乙方结算相关费用的行为。代缴不等于代吃，也不等于代被吃。</p>
+
+      <h4>第二条 服务内容</h4>
+      <p><span class="article-num">2.1</span>甲方提供"大马接送"服务，接送范围限于君兰中学周边三公里。超出三公里的，大马有权拒绝出发，或以"马累了"为由原地休息，休息时长不计入服务时长。</p>
+      <p><span class="article-num">2.2</span>接送时间为每日上学前与放学后各一次，具体时刻以大马当天心情为准，甲方不做分钟级承诺，亦不接受"别人家的马都准时"之类的比较。</p>
+      <p><span class="article-num">2.3</span>大马行驶途中允许走绿化带、人行道，以及其他看上去比较近的小路。因此产生的扣分、罚款、围观、拍照、上热搜，由乙方自行承担，甲方不承担连带责任。</p>
+
+      <h4>第三条 费用构成</h4>
+      <p><span class="article-num">3.1</span>饲料费：按实际投喂量计算，青草每斤八元，胡萝卜每根五元，暑假作业按页计费，每页两元，字迹工整者不打折。</p>
+      <p><span class="article-num">3.2</span>精神抚慰费：大马在接送过程中如遭遇鸣笛、堵车、雨天，以及乙方子女在马背上唱歌等情形，甲方有权收取精神抚慰费，标准为每次三十元。</p>
+      <p><span class="article-num">3.3</span>马蹄磨损费：按里程计收，每公里一元。大马奔跑、跳跃、急停，以及在绿化带中原地转圈的，按双倍计收；转圈超过十圈的，按三倍计收。</p>
+      <p><span class="article-num">3.4</span>上述费用均可在结算时以锅盔抵现，汇率十比一。乙方不得以"锅盔是我自己烙的"为由主张免付，亦不得主张锅盔的成本价。</p>
+
+      <h4>第四条 代缴方式与结算</h4>
+      <p><span class="article-num">4.1</span>甲方于每月最后一日向乙方出具《大马饲料费结算单》，乙方应在收到之日起三日内完成支付。结算单以手写为准，字迹潦草不影响其效力。</p>
+      <p><span class="article-num">4.2</span>乙方逾期未付的，每逾期一日按未付金额的百分之十计收滞纳金，滞纳金同样可以锅盔抵现。以锅盔抵现的，须为当日新烙，凉透的按半价折算。</p>
+      <p><span class="article-num">4.3</span>乙方连续两个月未付的，甲方有权暂停接送服务，并将乙方子女的暑假作业抵扣为饲料。抵扣后作业不予归还，乙方不得索要，不得追问大马是否喜欢数学。</p>
+
+      <h4>第五条 双方权利义务</h4>
+      <p><span class="article-num">5.1</span>甲方应保证大马在出发前已完成进食、饮水，以及与荣哥的日常对话。大马未进食的，甲方应提前告知乙方，乙方可选择等待，或选择步行，或选择相信大马。</p>
+      <p><span class="article-num">5.2</span>乙方应保证其子女不在马背上写作业、不吃锅盔、不唱歌，不与大马对视超过十秒，不在马背上讨论"这匹马到底是不是马"。</p>
+      <p><span class="article-num">5.3</span>乙方子女在马背上掉落书包、水杯、试卷的，甲方不负责追回。试卷被大马踩踏的，视为已批改；被咬去一角的，视为已订正。</p>
+
+      <h4>第六条 迟到、早退与不可抗力</h4>
+      <p><span class="article-num">6.1</span>因大马中途停下吃草导致的迟到，属于本协议项下的正常服务状态，不构成违约，甲方不承担任何责任，亦无需补偿课时。</p>
+      <p><span class="article-num">6.2</span>因大马受惊、发脾气，以及突然决定往回走导致的早退，同样不构成违约。乙方可于次日向荣哥口头反映，荣哥有权不作回应。</p>
+      <p><span class="article-num">6.3</span>地震、台风、暴雨，以及君兰中学临时放假，属于不可抗力，双方互不追责。大马在不可抗力期间的口粮仍由乙方按日结算，理由是马不会因为放假就不饿。</p>
+
+      <h4>第七条 安全与保险</h4>
+      <p><span class="article-num">7.1</span>乙方应自行评估子女乘坐大马的风险。乙方子女被马踹、被马甩、被马喷鼻息、被马啃头发，均属正常风险范围，不构成甲方的过错。</p>
+      <p><span class="article-num">7.2</span>甲方不提供任何保险。乙方坚持投保的，可自行前往保险公司咨询，并如实告知标的物为一匹马；保险公司拒保的，不影响本协议继续履行。</p>
+      <p><span class="article-num">7.3</span>乙方子女在马背上受伤的，甲方应第一时间提供创可贴一张、锅盔半个，并协助联系就近诊所。创可贴与锅盔不计入费用，属于甲方的诚意。</p>
+
+      <h4>第八条 争议解决</h4>
+      <p><span class="article-num">8.1</span>因本协议产生的争议，双方应友好协商；协商不成的，提交大马裁决。大马裁决以嘶鸣一声为同意、跺蹄两下为反对、转身离开为不予受理。</p>
+      <p><span class="article-num">8.2</span>大马裁决作出后立即生效，不得申请复议，不得申请仲裁，不得向消费者协会投诉一匹马。</p>
+
+      <h4>第九条 生效</h4>
+      <p><span class="article-num">9.1</span>本协议自双方签字（并按蹄印）之日起生效，有效期至乙方子女初中毕业或大马退休，以先到者为准。大马退休的认定标准为：连续三日拒绝出栏。</p>
+      <p><span class="article-num">9.2</span>本协议一式三份，甲方、乙方、大马各执一份。大马执有的一份带有草料味，请乙方不要以味道为由要求更换。</p>
+      <p><span class="article-num">9.3</span>本协议最终解释权归狗屁补习班所有。如与常识冲突，以大马的心情为准。</p>
+
+      <div class="seal">
+        <p>甲方：狗屁补习班（大马代理人：荣哥）</p>
+        <p>乙方（监护人签字）：___________</p>
+        <p>大马（蹄印）：🐴</p>
+        <p>签署日期：2026 年 ___ 月 ___ 日</p>
+        <div class="stamp">大马已阅</div>
+      </div>
+</div>
+    <div class="md-dialog-actions">
+      <button class="btn-text" type="button" data-close-dialog>我再想想（大马等不及了）</button>
+      <button class="btn-filled" type="button" data-sign="dialog2">同意代缴</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  var root = document.documentElement;
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var supportsIO = 'IntersectionObserver' in window;
+
+  /* ---------- top app bar: elevation + scroll progress ---------- */
+  var topBar = document.getElementById('topBar');
+  var progressBar = document.getElementById('scrollProgress');
+  var queued = false;
+
+  function renderScroll() {
+    var y = window.pageYOffset || document.documentElement.scrollTop;
+    if (topBar) topBar.classList.toggle('scrolled', y > 8);
+    if (progressBar) {
+      var max = document.documentElement.scrollHeight - window.innerHeight;
+      progressBar.style.transform = 'scaleX(' + (max > 0 ? Math.min(1, y / max) : 0) + ')';
+    }
+    queued = false;
+  }
+
+  window.addEventListener('scroll', function () {
+    if (queued) return;
+    queued = true;
+    window.requestAnimationFrame(renderScroll);
+  }, { passive: true });
+
+  /* keep anchor offsets in sync with the real top bar height (the nav may wrap on mobile) */
+  function syncAppBarHeight() {
+    if (!topBar) return;
+    var h = Math.ceil(topBar.getBoundingClientRect().height);
+    if (h > 0) root.style.setProperty('--app-bar-h', h + 'px');
+  }
+
+  syncAppBarHeight();
+  window.addEventListener('resize', syncAppBarHeight);
+  window.addEventListener('load', syncAppBarHeight);
+  if (window.ResizeObserver && topBar) {
+    new ResizeObserver(syncAppBarHeight).observe(topBar);
+  }
+  if (document.fonts && document.fonts.ready && typeof document.fonts.ready.then === 'function') {
+    document.fonts.ready.then(syncAppBarHeight).catch(function () {});
+  }
+
+  renderScroll();
+
+  /* ---------- reveal on scroll ---------- */
+  var revealables = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+
+  if (!supportsIO || reduceMotion) {
+    revealables.forEach(function (el) { el.classList.add('is-visible'); });
+  } else {
+    var revealObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    revealables.forEach(function (el) { revealObserver.observe(el); });
+  }
+
+  /* ---------- scroll spy for the navigation ---------- */
+  var navAnchors = Array.prototype.slice.call(document.querySelectorAll('.nav-links a[href^="#"]'));
+  var spied = [];
+  navAnchors.forEach(function (a) {
+    var target = document.querySelector(a.getAttribute('href'));
+    if (target) spied.push({ link: a, section: target });
+  });
+
+  if (supportsIO && spied.length) {
+    var spyObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        spied.forEach(function (pair) {
+          var active = pair.section === entry.target;
+          pair.link.classList.toggle('active', active);
+          if (active) {
+            pair.link.setAttribute('aria-current', 'true');
+          } else {
+            pair.link.removeAttribute('aria-current');
+          }
+        });
+      });
+    }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+    spied.forEach(function (pair) { spyObserver.observe(pair.section); });
+  }
+
+  /* ---------- ripple ---------- */
+  document.addEventListener('pointerdown', function (event) {
+    if (reduceMotion) return;
+    var host = event.target.closest('.ripple');
+    if (!host) return;
+    var rect = host.getBoundingClientRect();
+    var size = Math.max(rect.width, rect.height) * 2.2;
+    var wave = document.createElement('span');
+    wave.className = 'ripple-wave';
+    wave.style.width = size + 'px';
+    wave.style.height = size + 'px';
+    wave.style.left = (event.clientX - rect.left - size / 2) + 'px';
+    wave.style.top = (event.clientY - rect.top - size / 2) + 'px';
+    host.appendChild(wave);
+    window.setTimeout(function () {
+      if (wave.parentNode) wave.parentNode.removeChild(wave);
+    }, 700);
+  });
+
+  /* ---------- dialogs ---------- */
+  var lastFocused = null;
+
+  function openDialog(id) {
+    var overlay = document.getElementById(id);
+    if (!overlay) return;
+    lastFocused = document.activeElement;
+    overlay.classList.add('show');
+    overlay.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('no-scroll');
+    window.setTimeout(function () {
+      var focusTarget = overlay.querySelector('.md-icon-button') ||
+                        overlay.querySelector('.md-dialog-actions .btn-filled') ||
+                        overlay.querySelector('button');
+      if (focusTarget) focusTarget.focus({ preventScroll: true });
+    }, 80);
+  }
+
+  function closeDialog(id) {
+    var overlay = document.getElementById(id);
+    if (!overlay) return;
+    overlay.classList.remove('show');
+    overlay.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('no-scroll');
+    if (lastFocused && typeof lastFocused.focus === 'function') {
+      lastFocused.focus({ preventScroll: true });
+    }
+    lastFocused = null;
+  }
+
+  /* ---------- snackbar ---------- */
+  var snackbar = document.getElementById('snackbar');
+  var snackbarTimer = null;
+
+  function showSnackbar(title, message) {
+    if (!snackbar) return;
+    var titleEl = snackbar.querySelector('.snackbar-title');
+    var descEl = snackbar.querySelector('.snackbar-desc');
+    if (titleEl && title) titleEl.textContent = title;
+    if (descEl && message) descEl.textContent = message;
+    snackbar.classList.add('show');
+    window.clearTimeout(snackbarTimer);
+    snackbarTimer = window.setTimeout(hideSnackbar, 4200);
+  }
+
+  function hideSnackbar() {
+    if (!snackbar) return;
+    snackbar.classList.remove('show');
+    window.clearTimeout(snackbarTimer);
+  }
+
+  function signTreaty(id) {
+    closeDialog(id);
+    if (id === 'dialog1') {
+      showSnackbar('签署成功！', '您已成功放弃普高，荣哥向您表示祝贺。');
+    } else {
+      showSnackbar('协议生效！', '大马已经知道了，正在磨蹄子准备出发。');
+    }
+  }
+
+  /* ---------- delegated interactions ---------- */
+  document.addEventListener('click', function (event) {
+    var opener = event.target.closest('[data-open-dialog]');
+    if (opener) {
+      event.preventDefault();
+      openDialog(opener.getAttribute('data-open-dialog'));
+      return;
+    }
+
+    var closer = event.target.closest('[data-close-dialog]');
+    if (closer) {
+      event.preventDefault();
+      var overlay = closer.closest('.md-dialog-overlay');
+      if (overlay) closeDialog(overlay.id);
+      return;
+    }
+
+    var signer = event.target.closest('[data-sign]');
+    if (signer) {
+      event.preventDefault();
+      signTreaty(signer.getAttribute('data-sign'));
+      return;
+    }
+
+    if (event.target.classList.contains('md-dialog-overlay')) {
+      closeDialog(event.target.id);
+      return;
+    }
+
+    if (event.target.closest('[data-snackbar-close]')) {
+      hideSnackbar();
+      return;
+    }
+
+    var scroller = event.target.closest('[data-scroll-to]');
+    if (scroller) {
+      var destination = document.querySelector(scroller.getAttribute('data-scroll-to'));
+      if (destination) destination.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+    }
+  });
+
+  /* keyboard support: treaty cards behave like buttons */
+  document.addEventListener('keydown', function (event) {
+    if (event.key === 'Enter' || event.key === ' ' || event.key === 'Spacebar') {
+      var card = event.target.closest('[role="button"][data-open-dialog]');
+      if (card && event.target === card) {
+        event.preventDefault();
+        openDialog(card.getAttribute('data-open-dialog'));
+        return;
+      }
+    }
+
+    if (event.key === 'Escape') {
+      var openOverlays = document.querySelectorAll('.md-dialog-overlay.show');
+      Array.prototype.forEach.call(openOverlays, function (overlay) { closeDialog(overlay.id); });
+      hideSnackbar();
+      return;
+    }
+
+    if (event.key === 'Tab') {
+      var visibleOverlay = document.querySelector('.md-dialog-overlay.show');
+      if (!visibleOverlay) return;
+      var focusables = visibleOverlay.querySelectorAll(
+        'button:not([disabled]), a[href], input, select, textarea, [tabindex]:not([tabindex="-1"])'
+      );
+      if (!focusables.length) return;
+      var first = focusables[0];
+      var last = focusables[focusables.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
+    }
+  });
+})();
+</script>
+</body>
+</html>
