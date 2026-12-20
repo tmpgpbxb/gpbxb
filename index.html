@@ -2054,16 +2054,16 @@ footer .last-updated time { font-variant-numeric: tabular-nums; }
   <div class="wrap">
     <div class="sec-title reveal">
       <h2>狗屁补习班宣传片</h2>
-      <div class="sub">1.0 新版 · 60fps · 代码逐帧渲染 · 没有 PPT · 统一 G 图标</div>
+      <div class="sub">1.1 新版 · 60fps · High 码率 · 代码逐帧渲染 · 没有 PPT · 统一 G 图标</div>
     </div>
     <div class="promo-card md-card reveal">
-      <video class="promo-video" controls playsinline preload="metadata" poster="assets/promo-poster.jpg?v=10">
-        <source src="assets/promo-2026.mp4?v=10" type="video/mp4">
-        你的浏览器不支持视频播放，请<a href="assets/promo-2026.mp4?v=10">直接下载宣传片</a>。
+      <video class="promo-video" controls playsinline preload="metadata" poster="assets/promo-poster.jpg?v=11">
+        <source src="https://github.com/tmpgpbxb/math/releases/download/v1.1/gpbxb-promo-2026.mp4" data-mirror="assets/promo-2026.mp4" type="video/mp4">
+        你的浏览器不支持视频播放，请<a href="https://github.com/tmpgpbxb/math/releases/download/v1.1/gpbxb-promo-2026.mp4">直接下载宣传片</a>。
       </video>
       <div class="promo-meta">
         <b>狗屁补习班 · 2026 宣传片</b>
-        <span>约 80 秒 · 1080p 60fps · 原创 BGM 与配音 · 已修正 TTS 抽风</span>
+        <span>约 80 秒 · 1080p 60fps · 约 4.5Mbps · 原创 BGM 与配音 · 已修正 TTS 抽风</span>
       </div>
     </div>
   </div>
@@ -2655,6 +2655,12 @@ footer .last-updated time { font-variant-numeric: tabular-nums; }
     ];
     function isLocal(u){ return u && !/^(https?:|data:|blob:|\/\/|#)/i.test(u); }
     function chain(u){ var rel = u.replace(/^\.?\//, ''); var out = []; for (var i=0;i<MIRRORS.length;i++) out.push(MIRRORS[i] + rel); out.push(u); return out; }
+    function urlsFor(el, def){
+      // If element has data-mirror="repo/relative/path", try mirrors of that path first, then the origin URL.
+      var rel = el.getAttribute('data-mirror');
+      if (rel) { var c = chain(rel); c.push(el.getAttribute('src') || def || ''); return c; }
+      return chain(el.getAttribute('src') || def || '');
+    }
     var imgs = document.querySelectorAll('img[src]');
     for (var i=0;i<imgs.length;i++){
       var im = imgs[i], s = im.getAttribute('src');
@@ -2677,8 +2683,10 @@ footer .last-updated time { font-variant-numeric: tabular-nums; }
         var sources = vid.querySelectorAll('source[src]');
         for (var k=0;k<sources.length;k++){
           (function(srcEl){
-            var s = srcEl.getAttribute('src'); if (!isLocal(s)) return;
-            var urls = chain(s), idx = 0;
+            var s = srcEl.getAttribute('src');
+            var dmem = srcEl.getAttribute('data-mirror');
+            if (!isLocal(s) && !dmem) return;
+            var urls = dmem ? (function(){ var c = chain(dmem); c.push(s); return c; })() : chain(s), idx = 0;
             function next(){ idx++; if (idx < urls.length){ srcEl.src = urls[idx]; vid.load(); } }
             function arm(){ var t = setTimeout(function(){ if (vid.readyState < 1) next(); }, 7000); srcEl.onerror = function(){ clearTimeout(t); next(); }; }
             srcEl.src = urls[0]; arm(); vid.load();
